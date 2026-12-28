@@ -1,53 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="si">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light">
 <title>ARUTHA MEDIA Intelligence Studio</title>
 <style>
-:root{color-scheme:light;--bg:#ffffff;--panel:#ffffff;--line:#e6ebe7;--text:#17231b;--muted:#69776e;--green:#27864a;--soft:#edf7f0}
-*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{width:min(760px,100% - 32px);margin:auto;padding:24px 0 52px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:76px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em;font-size:13px}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#d9f4e1,#8bcda0);display:grid;place-items:center;color:#12351e;font-size:19px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.17em}
-.status{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.dot{width:7px;height:7px;border-radius:50%;background:#aab5ad}.dot.ok{background:var(--green);box-shadow:0 0 10px #83dda188}.dot.bad{background:#f08b7d}
-main{text-align:center}.eyebrow{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(30px,6vw,45px);line-height:1.12;letter-spacing:-.045em;margin:13px 0 12px}.hero p{color:var(--muted);font-size:14px;max-width:510px;margin:0 auto}
-.searchbox{margin:34px auto 0;text-align:left;padding:20px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 12px 36px #193b2510}.searchbox label{display:block;font-weight:700;font-size:14px;margin-bottom:10px}.searchbox textarea{width:100%;resize:vertical;min-height:90px;background:#fbfdfb;border:1px solid #dce5de;border-radius:11px;padding:13px;color:var(--text);font:inherit;font-size:14px;outline:none}.searchbox textarea:focus{border-color:#6dbb83}.searchbox textarea::placeholder{color:#98a39b}
-.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.hint{font-size:11px;color:var(--muted)}button{border:0;border-radius:10px;background:var(--green);color:#0b1b10;font-weight:800;padding:11px 15px;cursor:pointer}button:hover{background:#d9f4e1}button:disabled{opacity:.6;cursor:wait}
-#message{min-height:18px;margin-top:11px;font-size:11px;color:var(--muted)}
-.more{margin-top:46px;text-align:left}.more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700;font-size:14px}.more summary::-webkit-details-marker{display:none}.more summary span:last-child{color:var(--green);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:14px}.tool{border:1px solid var(--line);background:#fbfdfb;border-radius:12px;padding:14px}.tool h3{font-size:13px;margin:0 0 4px}.tool p{font-size:11px;color:var(--muted);margin:0}.num{color:var(--green);font-size:10px;letter-spacing:.1em;margin-bottom:7px}
-.workflow{margin-top:28px;color:var(--muted);font-size:11px;line-height:2}.workflow strong{color:#315c3e}
-footer{border-top:1px solid var(--line);margin-top:42px;padding-top:15px;color:#849188;font-size:10px;text-align:center}
-@media(max-width:520px){.top{margin-bottom:58px}.grid{grid-template-columns:1fr}.searchbox{padding:15px}.actions{align-items:flex-start;flex-direction:column}.actions button{width:100%}}
-
-/* Strict white theme override */
-html,body{background:#ffffff!important;background-image:none!important;color:#17231b!important;color-scheme:light!important}
-.wrap,main,header,section,details,footer{background:#ffffff!important;background-image:none!important}
-.searchbox,.tool{background:#ffffff!important;background-image:none!important;box-shadow:none!important;border-color:#e5e9e6!important}
-.searchbox textarea{background:#ffffff!important;color:#17231b!important;border-color:#d9e0db!important}
-.hero h1,.searchbox label,.tool h3,.brand{color:#17231b!important}
-.hero p,.hint,.tool p,.status,#message,.workflow,footer,.brand small{color:#68756d!important}
-.more summary{background:#ffffff!important;color:#17231b!important;border-color:#e5e9e6!important}
-button{background:#27864a!important;color:#ffffff!important}
-button:hover{background:#1f713d!important}
+:root{color-scheme:light;--line:#e5e9e6;--text:#17231b;--muted:#68756d;--green:#27864a}
+*{box-sizing:border-box}html,body{margin:0;background:#fff!important;color:var(--text);font:15px/1.6 Inter,system-ui,-apple-system,"Noto Sans Sinhala","Segoe UI",sans-serif}
+.wrap{width:min(760px,100% - 32px);margin:auto;padding:24px 0 52px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em;font-size:13px}.mark{width:36px;height:36px;border-radius:11px;background:#e8f5eb;display:grid;place-items:center;color:#176333;font-size:19px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.17em}
+.status{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.dot{width:7px;height:7px;border-radius:50%;background:#aab5ad}.dot.ok{background:var(--green)}.dot.bad{background:#e47d70}
+main{text-align:center}.eyebrow{color:var(--green);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.hero h1{font-size:clamp(28px,5.5vw,42px);line-height:1.25;letter-spacing:-.035em;margin:13px 0 12px}.hero p{color:var(--muted);font-size:14px;max-width:530px;margin:0 auto}
+.searchbox{margin:32px auto 0;text-align:left;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff}.searchbox label{display:block;font-weight:700;font-size:14px;margin-bottom:10px}.searchbox textarea{width:100%;resize:vertical;min-height:94px;background:#fff;border:1px solid #d9e0db;border-radius:10px;padding:13px;color:var(--text);font:inherit;font-size:14px;outline:none}.searchbox textarea:focus{border-color:#6dbb83}.searchbox textarea::placeholder{color:#98a39b}
+.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.hint{font-size:11px;color:var(--muted)}button{border:0;border-radius:10px;background:var(--green);color:#fff;font-weight:700;padding:11px 15px;cursor:pointer}button:hover{background:#1f713d}button:disabled{opacity:.6;cursor:wait}#message{min-height:20px;margin-top:11px;font-size:11px;color:var(--muted)}
+.more{margin-top:42px;text-align:left}.more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700;font-size:14px}.more summary::-webkit-details-marker{display:none}.more summary span:last-child{color:var(--green)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:14px}.tool{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px}.tool h3{font-size:13px;margin:0 0 4px}.tool p{font-size:11px;color:var(--muted);margin:0}.num{color:var(--green);font-size:10px;letter-spacing:.1em;margin-bottom:7px}
+.workflow{margin-top:27px;color:var(--muted);font-size:11px;line-height:2}.workflow strong{color:#315c3e}footer{border-top:1px solid var(--line);margin-top:40px;padding-top:15px;color:#849188;font-size:10px;text-align:center}
+@media(max-width:520px){.top{margin-bottom:52px}.grid{grid-template-columns:1fr}.searchbox{padding:15px}.actions{align-items:flex-start;flex-direction:column}.actions button{width:100%}}
 </style></head>
 <body><div class="wrap">
-<header class="top"><div class="brand"><div class="mark">අ</div><div>ARUTHA MEDIA<small>INTELLIGENCE STUDIO</small></div></div><div class="status"><span class="dot" id="statusDot"></span><span id="statusText">Checking AI…</span></div></header>
+<header class="top"><div class="brand"><div class="mark">අ</div><div>ARUTHA MEDIA<small>INTELLIGENCE STUDIO</small></div></div><div class="status"><span class="dot" id="statusDot"></span><span id="statusText">AI පරීක්ෂා කරමින්…</span></div></header>
 <main>
-<section class="hero"><div class="eyebrow">Discover · Create · Grow</div><h1>What content opportunity<br>shall we explore today?</h1><p>A simple workspace to find ideas, understand audiences and create original content for Arutha MEDIA.</p></section>
-<section class="searchbox"><label for="topic">What are we looking for?</label><textarea id="topic" placeholder="Enter a topic, trend or content idea…"></textarea><div class="actions"><span class="hint">You can also leave this blank to explore a broad topic.</span><button id="checkBtn" type="button">Check AI connection</button></div><div id="message" role="status">Checking the AI service…</div></section>
-<details class="more"><summary><span>More tools</span><span>＋</span></summary><div class="grid">
-<article class="tool"><div class="num">01 · DISCOVER</div><h3>Viral Radar</h3><p>Find timely topics and content opportunities.</p></article>
-<article class="tool"><div class="num">02 · UNDERSTAND</div><h3>Viral Analyzer</h3><p>Explore hooks, emotions and audience psychology.</p></article>
-<article class="tool"><div class="num">03 · IMAGINE</div><h3>Idea Studio</h3><p>Turn opportunities into original story ideas.</p></article>
-<article class="tool"><div class="num">04 · CREATE</div><h3>Content Creator</h3><p>Build scripts, hooks and captions.</p></article>
-<article class="tool"><div class="num">05 · PROTECT</div><h3>Rights &amp; Safety</h3><p>Review rights, originality and monetization risks.</p></article>
-<article class="tool"><div class="num">06 · ORGANIZE</div><h3>Content Planner</h3><p>Plan and organize publishing.</p></article>
-<article class="tool"><div class="num">07 · IMPROVE</div><h3>Performance Lab</h3><p>Learn from results and improve future content.</p></article>
+<section class="hero"><div class="eyebrow">Discover · Create · Grow</div><h1>අද අපි හොයන්නේ මොන වගේ<br>Content Opportunity එකක්ද?</h1><p>Trending topics හොයලා, audience එක තේරුම් අරගෙන, original content ideas හදාගන්න සරල workspace එකක්.</p></section>
+<section class="searchbox"><label for="topic">ඔයාට Research කරන්න ඕන Topic එක මොකක්ද?</label><textarea id="topic" placeholder="උදා: Sri Lanka trending topics, funny stories, sports, amazing facts…"></textarea><div class="actions"><span class="hint">Topic එකක් නැත්නම් හිස්ව තියන්න. Broad research එකකින් පටන් ගන්න පුළුවන්.</span><button id="checkBtn" type="button">AI Connection පරීක්ෂා කරන්න</button></div><div id="message" role="status">AI service එකට connect වෙමින්…</div></section>
+<details class="more"><summary><span>අනෙක් Tools (More Tools)</span><span>＋</span></summary><div class="grid">
+<article class="tool"><div class="num">01 · DISCOVER</div><h3>Viral Radar</h3><p>දැනට trending topics සහ content opportunities හොයනවා.</p></article>
+<article class="tool"><div class="num">02 · UNDERSTAND</div><h3>Viral Analyzer</h3><p>Viral hooks, emotions සහ audience psychology විශ්ලේෂණය කරනවා.</p></article>
+<article class="tool"><div class="num">03 · IMAGINE</div><h3>Idea Studio</h3><p>අලුත් සහ original content ideas හදනවා.</p></article>
+<article class="tool"><div class="num">04 · CREATE</div><h3>Content Creator</h3><p>Scripts, hooks සහ captions සකස් කරනවා.</p></article>
+<article class="tool"><div class="num">05 · PROTECT</div><h3>Rights &amp; Safety</h3><p>Copyright, originality සහ monetization risks පරීක්ෂා කරනවා.</p></article>
+<article class="tool"><div class="num">06 · ORGANIZE</div><h3>Content Planner</h3><p>Content calendar එක සහ publishing plan එක හදනවා.</p></article>
+<article class="tool"><div class="num">07 · IMPROVE</div><h3>Performance Lab</h3><p>Performance data බලලා ඊළඟ content improve කරනවා.</p></article>
 </div></details>
-<div class="workflow"> <strong>Discover</strong> → Analyze → Create → Check → Publish &amp; Learn</div>
+<div class="workflow"><strong>Discover</strong> → Analyze → Create → Rights Check → Publish &amp; Learn</div>
 </main><footer>© ARUTHA MEDIA · Intelligence Studio</footer></div>
 <script>
 const API_URL="https://aruthamedia.danushkarealit.workers.dev/";
 const dot=document.getElementById("statusDot"),statusText=document.getElementById("statusText"),message=document.getElementById("message"),button=document.getElementById("checkBtn");
-async function checkConnection(){button.disabled=true;button.textContent="Checking…";dot.className="dot";statusText.textContent="Checking AI…";message.textContent="Connecting to Arutha MEDIA AI…";try{const r=await fetch(API_URL);if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.success!==true)throw Error("Invalid response");dot.className="dot ok";statusText.textContent="AI online";message.textContent="AI service connected successfully. Research features are being built next."; }catch(e){dot.className="dot bad";statusText.textContent="AI offline";message.textContent="Could not connect. Please try again.";}finally{button.disabled=false;button.textContent="Check AI connection";}}
+async function checkConnection(){button.disabled=true;button.textContent="පරීක්ෂා කරමින්…";dot.className="dot";statusText.textContent="AI පරීක්ෂා කරමින්…";message.textContent="Arutha MEDIA AI service එකට connect වෙමින්…";try{const r=await fetch(API_URL);if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(d.success!==true)throw Error("Invalid response");dot.className="dot ok";statusText.textContent="AI Online";message.textContent="AI service එක සාර්ථකව connect වෙලා. ඊළඟ පියවරේදී Research features සම්බන්ධ කරමු."; }catch(e){dot.className="dot bad";statusText.textContent="AI Offline";message.textContent="දැනට connect වෙන්න බැහැ. නැවත උත්සාහ කරන්න.";}finally{button.disabled=false;button.textContent="AI Connection පරීක්ෂා කරන්න";}}
 button.addEventListener("click",checkConnection);checkConnection();
 </script></body></html>
