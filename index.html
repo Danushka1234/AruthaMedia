@@ -20,6 +20,42 @@
 .workflow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:22px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fcfdfc;font-size:10px;color:var(--muted)}.workflow b{color:#3d6248}.workflow i{font-style:normal;color:#b3bdb6}
 .empty{border:1px dashed #dce5de;background:#fcfdfc;border-radius:13px;padding:34px 20px;text-align:center;margin-top:18px}.empty-icon{width:42px;height:42px;border-radius:13px;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;font-size:19px;margin:0 auto 12px}.empty h3{font-size:13px;margin:0 0 5px}.empty p{font-size:11px;color:var(--muted);margin:0 auto;max-width:430px}.module-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:center}
 .footer{border-top:1px solid var(--line);padding-top:16px;margin-top:38px;display:flex;justify-content:space-between;color:#98a39b;font-size:9px}
+/* Simple Overview layout restored */
+.home-mode .app{display:block;min-height:100vh}
+.home-mode .sidebar,.home-mode .topbar{display:none}
+.home-mode .content{width:min(760px,100% - 32px);margin:0 auto;padding:24px 0 52px}
+.home-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:68px}
+.home-brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.04em}
+.home-brand-mark{width:36px;height:36px;border-radius:11px;background:#e8f5eb;display:grid;place-items:center;color:#176333;font-size:19px}
+.home-brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.17em}
+.home-status{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}
+.home-hero{text-align:center;margin-bottom:0}
+.home-hero .eyebrow{font-size:10px;letter-spacing:.15em}
+.home-hero h1{font-size:clamp(28px,5.5vw,42px);line-height:1.25;letter-spacing:-.035em;margin:13px 0 12px}
+.home-hero p{color:var(--muted);font-size:14px;max-width:530px;margin:0 auto}
+.home-search{margin:32px auto 0;text-align:left;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:none}
+.home-search label{display:block;font-weight:700;font-size:14px;margin-bottom:10px}
+.home-search textarea{width:100%;resize:vertical;min-height:94px;background:#fff;border:1px solid #d9e0db;border-radius:10px;padding:13px;color:var(--ink);font:inherit;font-size:14px;outline:none}
+.home-search textarea:focus{border-color:#6dbb83;box-shadow:none}
+.home-search textarea::placeholder{color:#98a39b}
+.home-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.home-hint{font-size:11px;color:var(--muted)}
+.home-search .primary{font-size:12px;padding:11px 15px;white-space:nowrap}
+.home-more{margin-top:42px;text-align:left}
+.home-more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-weight:700;font-size:14px}
+.home-more summary::-webkit-details-marker{display:none}
+.home-more summary span:last-child{color:var(--green)}
+.home-tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:14px}
+.home-tool{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px;text-align:left;cursor:pointer}
+.home-tool:hover{border-color:#b7d8bf;background:#fcfdfc}
+.home-tool .num{color:var(--green);font-size:10px;letter-spacing:.1em;margin-bottom:7px}
+.home-tool strong{display:block;font-size:13px;margin-bottom:4px}
+.home-tool p{font-size:11px;color:var(--muted);margin:0}
+.home-workflow{margin-top:27px;color:var(--muted);font-size:11px;line-height:2;text-align:center}
+.home-workflow strong{color:#315c3e}
+.home-footer{border-top:1px solid var(--line);margin-top:40px;padding-top:15px;color:#849188;font-size:10px;text-align:center}
+@media(max-width:520px){.home-mode .content{width:calc(100% - 30px);padding:22px 0 40px}.home-top{margin-bottom:52px}.home-tool-grid{grid-template-columns:1fr}.home-search{padding:15px}.home-actions{align-items:stretch;flex-direction:column}.home-search .primary{width:100%}.home-status{font-size:10px}}
+
 @media(max-width:850px){.app{grid-template-columns:210px 1fr}.content{width:calc(100% - 42px)}.topbar{padding:0 22px}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.app{display:block}.sidebar{position:fixed;z-index:20;left:-270px;top:0;width:246px;transition:left .2s;box-shadow:12px 0 30px rgba(0,0,0,.08)}.sidebar.open{left:0}.menu-btn{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}.topbar{height:58px;padding:0 15px}.mobile-brand{display:block;font-size:11px;font-weight:850;letter-spacing:.04em}.crumb{display:none}.top-right{gap:7px}.status{font-size:9px;padding:6px 8px}.content{width:calc(100% - 30px);padding:27px 0 45px}.page-head{margin-bottom:20px}.date-note{display:none}.research-panel{padding:16px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-bottom{align-items:stretch;flex-direction:column}.form-bottom button{width:100%}.module-grid{grid-template-columns:1fr 1fr;gap:9px}.module-card{padding:13px;min-height:145px}.workflow{line-height:1.9}.footer{gap:12px;flex-direction:column}}
 @media(max-width:390px){.module-grid{grid-template-columns:1fr}.module-card{min-height:120px}}
@@ -93,7 +129,7 @@ const pages={
 };
 const content=document.getElementById("pageContent"),crumb=document.getElementById("crumbName"),sidebar=document.getElementById("sidebar");
 function showPage(key){
- const p=pages[key]||pages.home;crumb.textContent=p.name;
+ const p=pages[key]||pages.home;document.body.classList.remove("home-mode");crumb.textContent=p.name;
  document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===key));
  if(key==="home"){location.hash="";renderHome();sidebar.classList.remove("open");return;}
  location.hash=key;
@@ -111,21 +147,30 @@ function showPage(key){
  sidebar.classList.remove("open");
 }
 function renderHome(){
- content.innerHTML=`<div class="page-head"><div><div class="eyebrow">YOUR MEDIA WORKSPACE</div><h1>අද අපි මොනවද හොයන්නේ?</h1><p>Content opportunities හඳුනාගෙන, audience එක තේරුම් අරගෙන, original content හදමු.</p></div><div class="date-note">ARUTHA MEDIA · Creator Workspace</div></div>
- <section class="panel research-panel"><h2 class="panel-title">අලුත් Research එකක් පටන් ගමු</h2><p class="panel-desc">ඔයාගේ Content idea එක හෝ Research topic එක මෙතනින් පටන් ගන්න.</p><form id="researchForm"><div class="field-grid">
- <div class="field full"><label for="topic">Research Topic</label><textarea id="topic" placeholder="උදා: Sri Lanka trending stories, science facts, local lifestyle…"></textarea></div>
- <div class="field"><label for="market">Target Market</label><select id="market"><option value="Sri Lanka">🇱🇰 Sri Lanka</option><option value="Global">🌍 Global</option><option value="United States">🇺🇸 United States</option><option value="United Kingdom">🇬🇧 United Kingdom</option><option value="Australia">🇦🇺 Australia</option><option value="India">🇮🇳 India</option><option value="Poland">🇵🇱 Poland</option><option value="Other">Other / වෙනත්</option></select></div>
- <div class="field"><label for="platform">Platform</label><select id="platform"><option>Facebook</option><option>YouTube</option><option>Instagram</option><option>TikTok</option><option>Multi-platform</option></select></div>
- </div><div class="form-bottom"><span class="small-hint">Topic එකක් නැත්නම් හිස්ව තියන්න. Broad research එකකින් පටන් ගන්න පුළුවන්.</span><button class="primary" type="submit">Research Setup සකස් කරන්න&nbsp; →</button></div><div class="notice" id="formNotice" role="status">Research setup එක සූදානම්. AI Research connection එක ඊළඟ development step එකේදී සම්බන්ධ කරමු.</div></form></section>
- <div class="section-row"><h2>ඔයාගේ Tools</h2><span>අවශ්‍ය Tool එක තෝරන්න</span></div><div class="module-grid">
- <button class="module-card" data-open="radar"><span class="m-icon">◉</span><strong>Viral Radar</strong><p>Trending topics සහ අලුත් content opportunities සොයන්න.</p><span class="arrow">Open tool →</span></button>
- <button class="module-card" data-open="analyzer"><span class="m-icon">⌕</span><strong>Viral Analyzer</strong><p>Hooks, emotions සහ viral psychology විශ්ලේෂණය කරන්න.</p><span class="arrow">Open tool →</span></button>
- <button class="module-card" data-open="ideas"><span class="m-icon">✳</span><strong>Idea Studio</strong><p>Original ideas සහ unique angles develop කරන්න.</p><span class="arrow">Open tool →</span></button>
- <button class="module-card" data-open="creator"><span class="m-icon">✎</span><strong>Content Creator</strong><p>Scripts, hooks, captions සහ content formats හදන්න.</p><span class="arrow">Open tool →</span></button>
- <button class="module-card" data-open="safety"><span class="m-icon">◇</span><strong>Rights &amp; Safety</strong><p>Originality, copyright සහ monetization risks බලන්න.</p><span class="arrow">Open tool →</span></button>
- <button class="module-card" data-open="planner"><span class="m-icon">▦</span><strong>Content Planner</strong><p>Content calendar සහ publishing workflow එක plan කරන්න.</p><span class="arrow">Open tool →</span></button>
- <button class="module-card" data-open="performance"><span class="m-icon">↗</span><strong>Performance Lab</strong><p>Content results බලලා ඊළඟ content improve කරන්න.</p><span class="arrow">Open tool →</span></button></div>
- <div class="workflow"><b>Discover</b><i>→</i> Analyze <i>→</i> Create <i>→</i> Rights &amp; Safety Check <i>→</i> Publish &amp; Learn</div><footer class="footer"><span>© ARUTHA MEDIA · Intelligence Studio</span><span>Built for original, responsible content creation.</span></footer>`;
+ document.body.classList.add("home-mode");
+ content.innerHTML=`<header class="home-top">
+ <div class="home-brand"><div class="home-brand-mark">අ</div><div>ARUTHA MEDIA<small>INTELLIGENCE STUDIO</small></div></div>
+ <div class="home-status"><span class="dot" id="apiDot"></span><span id="apiStatus">AI පරීක්ෂා කරමින්…</span></div>
+ </header>
+ <main>
+ <section class="home-hero"><div class="eyebrow">Discover · Create · Grow</div><h1>අද අපි හොයන්නේ මොන වගේ<br>Content Opportunity එකක්ද?</h1><p>Trending topics හොයලා, audience එක තේරුම් අරගෙන, original content ideas හදාගන්න සරල workspace එකක්.</p></section>
+ <section class="home-search"><form id="researchForm">
+ <label for="topic">ඔයාට Research කරන්න ඕන Topic එක මොකක්ද?</label>
+ <textarea id="topic" placeholder="උදා: Sri Lanka trending topics, science facts, local lifestyle…"></textarea>
+ <input type="hidden" id="market" value="Sri Lanka"><input type="hidden" id="platform" value="Facebook">
+ <div class="home-actions"><span class="home-hint">Topic එකක් නැත්නම් හිස්ව තියන්න. Broad research එකකින් පටන් ගන්න පුළුවන්.</span><button class="primary" type="submit">Research පටන් ගමු →</button></div>
+ </form></section>
+ <details class="home-more"><summary><span>අනෙක් Tools (More Tools)</span><span>＋</span></summary><div class="home-tool-grid">
+ <button class="home-tool" data-open="radar" type="button"><div class="num">01 · DISCOVER</div><strong>Viral Radar</strong><p>Content opportunities සහ audience interests හඳුනාගන්න.</p></button>
+ <button class="home-tool" data-open="analyzer" type="button"><div class="num">02 · UNDERSTAND</div><strong>Viral Analyzer</strong><p>Hooks, emotions සහ audience psychology විශ්ලේෂණය කරන්න.</p></button>
+ <button class="home-tool" data-open="ideas" type="button"><div class="num">03 · IMAGINE</div><strong>Idea Studio</strong><p>අලුත් සහ original content ideas හදාගන්න.</p></button>
+ <button class="home-tool" data-open="creator" type="button"><div class="num">04 · CREATE</div><strong>Content Creator</strong><p>Scripts, hooks සහ captions සකස් කරන්න.</p></button>
+ <button class="home-tool" data-open="safety" type="button"><div class="num">05 · PROTECT</div><strong>Rights &amp; Safety</strong><p>Copyright, originality සහ safety risks පරීක්ෂා කරන්න.</p></button>
+ <button class="home-tool" data-open="planner" type="button"><div class="num">06 · ORGANIZE</div><strong>Content Planner</strong><p>Content calendar සහ publishing plan එක සකස් කරන්න.</p></button>
+ <button class="home-tool" data-open="performance" type="button"><div class="num">07 · IMPROVE</div><strong>Performance Lab</strong><p>Performance data වලින් content improve කරන්න.</p></button>
+ </div></details>
+ <div class="home-workflow"><strong>Discover</strong> → Analyze → Create → Rights Check → Publish &amp; Learn</div>
+ </main><footer class="home-footer">© ARUTHA MEDIA · Intelligence Studio</footer>`;
  wireForm(document.getElementById("researchForm"),"radar","topic","market","platform");
  content.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.open)));
 }
