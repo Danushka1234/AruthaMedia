@@ -231,3 +231,6 @@ function wireForm(form,moduleKey,detailId,marketId,platformId){
 
 async function checkApi(){const dot=document.getElementById("apiDot"),label=document.getElementById("apiStatus");try{const r=await fetch(API_URL);if(!r.ok)throw Error("offline");const d=await r.json();if(!d.success)throw Error("offline");dot.className="dot ok";label.textContent="AI Service Online";}catch(e){dot.className="dot bad";label.textContent="AI Service Offline";}}
 renderHome();checkApi();if(pages[location.hash.slice(1)])showPage(location.hash.slice(1));
+</script>
+</body>
+</html>
