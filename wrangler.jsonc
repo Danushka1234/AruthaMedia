@@ -3,6 +3,6 @@
   "name": "arutha-media-studio",
   "compatibility_date": "2026-12-28",
   "assets": {
-    "directory": "."
+    "directory": "./public"
   }
 }
